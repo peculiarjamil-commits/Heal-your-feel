@@ -2,7 +2,7 @@
 
 name: Build Heal your feel APK
 
-on:
+"on":
   workflow_dispatch:
   push:
     paths:
